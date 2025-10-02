@@ -1,0 +1,23 @@
+sl-card {
+    --border-color: blue;
+    --border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+sl-card .header {
+    display: flex;
+    background-color: aquamarine;
+    justify-content: start;
+    align-items: center;
+    gap: 5px;
+}
+
+sl-card .footer {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 5px;
+}

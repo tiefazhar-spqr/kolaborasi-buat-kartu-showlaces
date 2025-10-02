@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoelace Lesson 2</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" 
+    href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/themes/light.css"/>
+   
+</head>
+<body>
+    <!-- SHOELACES CARD -->
+     <sl-card class="card">
+        <div slot="header" class="header">
+            <sl-avatar
+            image= "Gibrun JPEG.jpg"
+            label="Avatar of a gray tabby kitten looking down"
+            ></sl-avatar>
+
+            <sl-icon slot="icon" name="person-arms-up"></sl-icon>
+            <h3>Sena Artis Hollywood</h3>
+        </div>
+        <p>
+            Sena adalah anak yang ganteng & playboy
+        </p>
+        <div slot="footer" class="footer">
+            <sl-button variant="primary" outline>
+                <sl-icon name="telephone-plus"></sl-icon>
+                Hubungi Aku
+            </sl-button>
+        </div>
+     </sl-card>
+
+     <script 
+     type="module" src="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/shoelace-autoloader.js"
+     ></script>
+</body>
+</html>
